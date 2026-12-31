@@ -1,0 +1,17 @@
+{
+  "grid_km": 3,
+  "best_model": "Gradient boosting",
+  "sigma2": 0.0008491468233760638,
+  "gamma_shape": 1177.6526420062075,
+  "n_cells": 250,
+  "validation_scores": {
+    "poisson_deviance": 0.3816405527077864,
+    "MAE": 0.18258627663889818,
+    "total_bias_%": -0.3850118678781045
+  },
+  "test_scores": {
+    "poisson_deviance": 0.367406847392289,
+    "MAE": 0.17336100569545543,
+    "total_bias_%": 0.5663587853106833
+  }
+}
